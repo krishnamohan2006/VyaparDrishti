@@ -1,6 +1,6 @@
 """
 Generate a professionally formatted DOCX from PROJECT_DOCUMENT.md
-NiryatRakshak-AI Academic Project Document
+VyaparDrishti Academic Project Document
 """
 
 from docx import Document
@@ -312,7 +312,7 @@ p = doc.add_paragraph()
 p.alignment = WD_ALIGN_PARAGRAPH.CENTER
 p.paragraph_format.space_before = Pt(24)
 p.paragraph_format.space_after  = Pt(6)
-run = p.add_run('NiryatRakshak-AI')
+run = p.add_run('VyaparDrishti')
 run.font.size = Pt(36)
 run.font.bold = True
 run.font.color.rgb = NAVY
@@ -366,7 +366,7 @@ section = doc.sections[0]
 header = section.header
 hp = header.paragraphs[0]
 hp.alignment = WD_ALIGN_PARAGRAPH.RIGHT
-run = hp.add_run('NiryatRakshak-AI  |  IEC2023043')
+run = hp.add_run('VyaparDrishti  |  IEC2023043')
 run.font.size = Pt(8)
 run.font.color.rgb = GREY
 run.font.name = 'Calibri'
@@ -388,7 +388,7 @@ run3 = fp.add_run()
 run3._r.append(instrText)
 run4 = fp.add_run()
 run4._r.append(fldChar2)
-run5 = fp.add_run('  |  NiryatRakshak-AI: Krishna Mohan (IEC2023043)')
+run5 = fp.add_run('  |  VyaparDrishti: Krishna Mohan (IEC2023043)')
 run5.font.size = Pt(8)
 run5.font.color.rgb = GREY
 
@@ -463,7 +463,7 @@ add_rich_paragraph(doc,
     "how India should calibrate its own trade policy response.")
 
 add_rich_paragraph(doc,
-    "**NiryatRakshak-AI** addresses this problem by combining econometric theory (the structural gravity model) "
+    "**VyaparDrishti** addresses this problem by combining econometric theory (the structural gravity model) "
     "with modern machine learning \u2014 XGBoost for nonlinear prediction, LSTM for time dynamics, Causal "
     "Forests for causal inference, Graph Neural Networks (GNNs) for trade network analysis, Reinforcement "
     "Learning (RL) for policy optimization, and SHAP-based explainable AI for model interpretability \u2014 to:")
@@ -551,7 +551,7 @@ add_rich_paragraph(doc,
     "with any gravity-type model, and apply it to NAFTA\u2019s tariff reductions. They find Mexico\u2019s "
     "welfare increased by 1.31%, the US gained 0.08%, and Canada gained 0.06%, with substantial "
     "heterogeneity across sectors. Their methodology for estimating sector-level trade elasticities is "
-    "directly adopted in NiryatRakshak-AI\u2019s trade diversion formula, where sector-specific Armington "
+    "directly adopted in VyaparDrishti\u2019s trade diversion formula, where sector-specific Armington "
     "elasticities determine the magnitude of diversion for each of India\u2019s 9 manufacturing sectors.")
 
 add_rich_paragraph(doc,
@@ -657,7 +657,7 @@ add_page_break(doc)
 doc.add_heading('3. Research Gap', level=1)
 add_horizontal_line(doc)
 
-add_rich_paragraph(doc, "The literature reveals several gaps that NiryatRakshak-AI addresses:")
+add_rich_paragraph(doc, "The literature reveals several gaps that VyaparDrishti addresses:")
 
 gaps = [
     "**Methodological Gap \u2014 No ML Ensemble for EU\u2013USA FTA Impact on India:** Prior studies on transatlantic FTA impacts on India (Francois et al., 2013; Jungmittag & Welfens, 2020) rely on CGE or linear gravity models. While Mao (2024) and Breinlich et al. (2021) demonstrate ML\u2019s superiority for trade prediction, no study has applied an **ensemble of ML techniques** (XGBoost, LSTM, Causal Forests, GNNs, RL) specifically to forecast EU\u2013USA FTA trade-diversion effects on India.",
@@ -666,7 +666,7 @@ gaps = [
     "**Temporal Dynamics Gap:** Static CGE models cannot capture the **phase-in dynamics** of FTA implementation (typically 5 years) or the evolution of India\u2019s trade structure over time. LSTM-based time-series modeling with monthly IMF DOTS data addresses this limitation.",
     "**Network Effects Gap:** No prior study models the **trade-network structure** when analyzing EU\u2013USA FTA impacts on India. GNN-based link prediction (using BACI bilateral trade as edges and gravity/WDI variables as features) captures how shocks propagate through the global trade network.",
     "**Policy Optimization Gap:** Existing studies identify vulnerability but do not provide **actionable policy recommendations**. Pandey and Unnikrishnan (2023) call for better policy design for India\u2019s FTAs. Our PPO-RL model optimizes India\u2019s tariff-cut response across 9 sectors simultaneously, balancing export gains against domestic adjustment costs \u2014 addressing this gap directly.",
-    "**Data Recency and Comprehensiveness Gap:** Many studies use data up to 2015\u20132018 and rely on 2\u20133 datasets. NiryatRakshak-AI integrates **12 datasets with data through 2024\u20132025**, incorporating post-COVID trade restructuring and the latest tariff/NTM changes.",
+    "**Data Recency and Comprehensiveness Gap:** Many studies use data up to 2015\u20132018 and rely on 2\u20133 datasets. VyaparDrishti integrates **12 datasets with data through 2024\u20132025**, incorporating post-COVID trade restructuring and the latest tariff/NTM changes.",
 ]
 for i, gap in enumerate(gaps, 1):
     add_numbered_item(doc, i, gap)
@@ -731,7 +731,7 @@ doc.add_heading('5. Theoretical Framework', level=1)
 add_horizontal_line(doc)
 
 add_rich_paragraph(doc,
-    "NiryatRakshak-AI is grounded in the **Structural Gravity Model** of international trade (Anderson & "
+    "VyaparDrishti is grounded in the **Structural Gravity Model** of international trade (Anderson & "
     "van Wincoop, 2003), augmented with sector-level Armington substitution elasticities estimated "
     "following the Caliendo-Parro (2015) methodology, the Viner (1950) trade-diversion/creation "
     "framework, and the ML-augmented gravity approach of Mao (2024).")
@@ -822,7 +822,7 @@ doc.add_heading('6. Datasets and Data Sources', level=1)
 add_horizontal_line(doc)
 
 add_rich_paragraph(doc,
-    "NiryatRakshak-AI uses **12 datasets** from credible international and national sources. The selection "
+    "VyaparDrishti uses **12 datasets** from credible international and national sources. The selection "
     "follows the comprehensive dataset documentation strategy described in the Dataset Documentation "
     "Report (IEC2023043). Four primary datasets provide the core trade and tariff data, supplemented by "
     "eight additional datasets covering macroeconomic indicators, gravity variables, exchange rates, NTMs, "
@@ -1468,7 +1468,7 @@ doc.add_heading('15. Conclusion', level=1)
 add_horizontal_line(doc)
 
 add_rich_paragraph(doc,
-    "NiryatRakshak-AI demonstrates that a potential EU\u2013USA FTA would create heterogeneous trade-diversion "
+    "VyaparDrishti demonstrates that a potential EU\u2013USA FTA would create heterogeneous trade-diversion "
     "effects on India\u2019s manufacturing sectors, with Textiles & Apparel, Leather & Footwear, and "
     "Vehicles & Transport being the most vulnerable. The ML-augmented gravity approach (following Mao, "
     "2024) consistently outperforms traditional gravity models, confirming the value of machine learning "
@@ -1553,13 +1553,14 @@ p.alignment = WD_ALIGN_PARAGRAPH.CENTER
 p.paragraph_format.space_before = Pt(12)
 run = p.add_run(
     "Submitted by Krishna Mohan (IEC2023043). All data sources are publicly available.\n"
-    "Code and reproducible pipeline available in the NiryatRakshak-AI repository.")
+    "Code and reproducible pipeline available in the VyaparDrishti repository.")
 run.font.size = Pt(9)
 run.font.color.rgb = GREY
 run.font.name = 'Calibri'
 run.italic = True
 
 # ── Save ────────────────────────────────────────────────────────────
-output_path = r"c:\Users\Krishna Mohan\Desktop\Hackathons\NiryatRakshak_AI\NiryatRakshak_AI_Project_Document.docx"
+output_path = r"c:\Users\Krishna Mohan\Desktop\Hackathons\VyaparDrishti\VyaparDrishti_Project_Document.docx"
 doc.save(output_path)
 print(f"SUCCESS: Document saved to {output_path}")
+

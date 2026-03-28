@@ -1,4 +1,4 @@
-# NiryatRakshak-AI: ML Forecasts of Trade-Diversion Effects from an EU–USA Free Trade Agreement on Indian Manufacturing Exports
+# VyaparDrishti: ML Forecasts of Trade-Diversion Effects from an EU–USA Free Trade Agreement on Indian Manufacturing Exports
 
 **Submitted by:** Krishna Mohan (IEC2023043)  
 **Course:** Innovation Management / Data Science Research Project  
@@ -35,7 +35,7 @@ India, as the world's fifth-largest economy and a significant exporter of manufa
 
 India's own experience with FTAs has been mixed. As Pandey and Unnikrishnan (2023) document, India has signed 13 FTAs, yet with the exception of agreements with South Asian neighbours, India has faced secular rises in trade deficits and reductions in export potential of competitive sectors. This track record underscores the importance of rigorous, data-driven assessment of how new mega-regional agreements between India's key trading partners would affect Indian manufacturing exports, and how India should calibrate its own trade policy response.
 
-**NiryatRakshak-AI** addresses this problem by combining econometric theory (the structural gravity model) with modern machine learning — XGBoost for nonlinear prediction, LSTM for time dynamics, Causal Forests for causal inference, Graph Neural Networks (GNNs) for trade network analysis, Reinforcement Learning (RL) for policy optimization, and SHAP-based explainable AI for model interpretability — to:
+**VyaparDrishti** addresses this problem by combining econometric theory (the structural gravity model) with modern machine learning — XGBoost for nonlinear prediction, LSTM for time dynamics, Causal Forests for causal inference, Graph Neural Networks (GNNs) for trade network analysis, Reinforcement Learning (RL) for policy optimization, and SHAP-based explainable AI for model interpretability — to:
 
 - Forecast the magnitude and sectoral composition of trade diversion effects on India's manufacturing exports
 - Identify the most vulnerable and most resilient manufacturing sectors
@@ -65,7 +65,7 @@ where $X_{ij}$ is the trade flow from country $i$ to $j$, $Y_i$ is GDP of export
 
 ### 2.2 Trade Diversion, NAFTA, and Mega-Regional Agreements
 
-**Caliendo and Parro (2015)**, in their influential *Review of Economic Studies* paper *"Estimates of the Trade and Welfare Effects of NAFTA,"* build a Ricardian model with sectoral linkages, trade in intermediate goods, and sectoral heterogeneity to quantify trade and welfare effects from tariff changes. They propose a new method to estimate **sectoral trade elasticities** consistent with any gravity-type model, and apply it to NAFTA's tariff reductions. They find Mexico's welfare increased by 1.31%, the US gained 0.08%, and Canada gained 0.06%, with substantial heterogeneity across sectors. Their methodology for estimating sector-level trade elasticities is directly adopted in NiryatRakshak-AI's trade diversion formula, where sector-specific Armington elasticities determine the magnitude of diversion for each of India's 9 manufacturing sectors.
+**Caliendo and Parro (2015)**, in their influential *Review of Economic Studies* paper *"Estimates of the Trade and Welfare Effects of NAFTA,"* build a Ricardian model with sectoral linkages, trade in intermediate goods, and sectoral heterogeneity to quantify trade and welfare effects from tariff changes. They propose a new method to estimate **sectoral trade elasticities** consistent with any gravity-type model, and apply it to NAFTA's tariff reductions. They find Mexico's welfare increased by 1.31%, the US gained 0.08%, and Canada gained 0.06%, with substantial heterogeneity across sectors. Their methodology for estimating sector-level trade elasticities is directly adopted in VyaparDrishti's trade diversion formula, where sector-specific Armington elasticities determine the magnitude of diversion for each of India's 9 manufacturing sectors.
 
 **Jungmittag and Welfens (2020)**, in *"EU-US Trade Post-Trump Perspectives: TTIP Aspects Related to Foreign Direct Investment and Innovation"* (International Economics and Economic Policy), argue that the standard CGE assessment of TTIP (Francois et al., 2013) underestimates the gains from deep integration because it ignores FDI-related and innovation-induced benefits. Using a Schumpeterian knowledge-production-function approach with panel data for 20 EU countries (2002–2012), they show that higher FDI stock-to-GDP ratios raise patent applications and that trade-related real income gains further stimulate innovation. They estimate a real income gain of nearly 2% for Germany from TTIP when trade, FDI, and innovation channels are combined. For our project, this finding is important because it suggests that the trade-diversion impact on India from an EU–USA FTA could be amplified when FDI reorientation and innovation dynamics (which cluster within FTA blocs) are considered, beyond what tariff-only models predict.
 
@@ -87,7 +87,7 @@ where $X_{ij}$ is the trade flow from country $i$ to $j$, $Y_i$ is GDP of export
 
 ### 2.5 Synthesis: Aligning Literature with the Project
 
-The literature reviewed above converges on several key insights that guide NiryatRakshak-AI:
+The literature reviewed above converges on several key insights that guide VyaparDrishti:
 
 1. **The gravity model remains the structural foundation** for trade-flow prediction (Anderson & van Wincoop, 2003; Mao, 2024; Baier & Regmi, 2023), but ML augmentation significantly improves predictive accuracy for nonlinear, high-dimensional trade data.
 
@@ -103,7 +103,7 @@ The literature reviewed above converges on several key insights that guide Nirya
 
 ## 3. Research Gap
 
-The literature reveals several gaps that NiryatRakshak-AI addresses:
+The literature reveals several gaps that VyaparDrishti addresses:
 
 1. **Methodological Gap — No ML Ensemble for EU–USA FTA Impact on India:** Prior studies on transatlantic FTA impacts on India (Francois et al., 2013; Jungmittag & Welfens, 2020) rely on CGE or linear gravity models. While Mao (2024) and Breinlich et al. (2021) demonstrate ML's superiority for trade prediction, no study has applied an **ensemble of ML techniques** (XGBoost, LSTM, Causal Forests, GNNs, RL) specifically to forecast EU–USA FTA trade-diversion effects on India.
 
@@ -117,7 +117,7 @@ The literature reveals several gaps that NiryatRakshak-AI addresses:
 
 6. **Policy Optimization Gap:** Existing studies identify vulnerability but do not provide **actionable policy recommendations**. Pandey and Unnikrishnan (2023) call for better policy design for India's FTAs. Our PPO-RL model optimizes India's tariff-cut response across 9 sectors simultaneously, balancing export gains against domestic adjustment costs — addressing this gap directly.
 
-7. **Data Recency and Comprehensiveness Gap:** Many studies use data up to 2015–2018 and rely on 2–3 datasets. NiryatRakshak-AI integrates **12 datasets with data through 2024–2025**, incorporating post-COVID trade restructuring and the latest tariff/NTM changes.
+7. **Data Recency and Comprehensiveness Gap:** Many studies use data up to 2015–2018 and rely on 2–3 datasets. VyaparDrishti integrates **12 datasets with data through 2024–2025**, incorporating post-COVID trade restructuring and the latest tariff/NTM changes.
 
 ---
 
@@ -154,7 +154,7 @@ To develop and evaluate an ensemble of machine learning models that forecast the
 
 ## 5. Theoretical Framework
 
-NiryatRakshak-AI is grounded in the **Structural Gravity Model** of international trade (Anderson & van Wincoop, 2003), augmented with sector-level Armington substitution elasticities estimated following the Caliendo-Parro (2015) methodology, the Viner (1950) trade-diversion/creation framework, and the ML-augmented gravity approach of Mao (2024).
+VyaparDrishti is grounded in the **Structural Gravity Model** of international trade (Anderson & van Wincoop, 2003), augmented with sector-level Armington substitution elasticities estimated following the Caliendo-Parro (2015) methodology, the Viner (1950) trade-diversion/creation framework, and the ML-augmented gravity approach of Mao (2024).
 
 ### 5.1 The Gravity Equation
 
@@ -203,7 +203,7 @@ Following Chakraborty and Singh (2020), the model accounts for non-tariff barrie
 
 ## 6. Datasets and Data Sources
 
-NiryatRakshak-AI uses **12 datasets** from credible international and national sources. The selection follows the comprehensive dataset documentation strategy described in the Dataset Documentation Report (IEC2023043). Four primary datasets provide the core trade and tariff data, supplemented by eight additional datasets covering macroeconomic indicators, gravity variables, exchange rates, NTMs, and India-specific statistics.
+VyaparDrishti uses **12 datasets** from credible international and national sources. The selection follows the comprehensive dataset documentation strategy described in the Dataset Documentation Report (IEC2023043). Four primary datasets provide the core trade and tariff data, supplemented by eight additional datasets covering macroeconomic indicators, gravity variables, exchange rates, NTMs, and India-specific statistics.
 
 ### Dataset 1: UN Comtrade Database — Bilateral Merchandise Trade Flows
 - **Source:** United Nations Statistics Division
@@ -655,7 +655,7 @@ This aligns with Pandey and Unnikrishnan (2023)'s recommendation for strategic t
 
 ## 15. Conclusion
 
-NiryatRakshak-AI demonstrates that a potential EU–USA FTA would create heterogeneous trade-diversion effects on India's manufacturing sectors, with Textiles & Apparel, Leather & Footwear, and Vehicles & Transport being the most vulnerable. The ML-augmented gravity approach (following Mao, 2024) consistently outperforms traditional gravity models, confirming the value of machine learning for trade forecasting documented by Breinlich et al. (2021) and Athey and Imbens (2019).
+VyaparDrishti demonstrates that a potential EU–USA FTA would create heterogeneous trade-diversion effects on India's manufacturing sectors, with Textiles & Apparel, Leather & Footwear, and Vehicles & Transport being the most vulnerable. The ML-augmented gravity approach (following Mao, 2024) consistently outperforms traditional gravity models, confirming the value of machine learning for trade forecasting documented by Breinlich et al. (2021) and Athey and Imbens (2019).
 
 The aggregate projected loss of $2.5–4.8 billion annually by 2035 is consistent with prior CGE estimates (Francois et al., 2013; Jungmittag & Welfens, 2020) while providing finer sectoral granularity and causal identification through the Causal Forest methodology pioneered by Wager and Athey (2018).
 
@@ -705,4 +705,5 @@ India's most effective response — as derived from the PPO-RL policy optimizer 
 
 ---
 
-*Submitted by Krishna Mohan (IEC2023043). All data sources are publicly available. Code and reproducible pipeline available in the NiryatRakshak-AI repository.*
+*Submitted by Krishna Mohan (IEC2023043). All data sources are publicly available. Code and reproducible pipeline available in the VyaparDrishti repository.*
+

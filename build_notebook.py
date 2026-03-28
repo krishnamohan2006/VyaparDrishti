@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """
-NiryatRakshak-AI  –  Notebook Builder
-Generates NiryatRakshak_AI_Kaggle.ipynb with a real-data ML pipeline.
+VyaparDrishti  –  Notebook Builder
+Generates VyaparDrishti_Kaggle.ipynb with a real-data ML pipeline.
 Run:  python build_notebook.py
 """
 import json, textwrap
@@ -24,7 +24,7 @@ cells = []
 #  CELL 1 — TITLE  (markdown)
 # ═════════════════════════════════════════════════════════════════════════════
 cells.append(md(r'''
-    # 🛡️ NiryatRakshak-AI — Real-Data ML Forecasts of EU–USA FTA Impact on India
+    # 🛡️ VyaparDrishti — Real-Data ML Forecasts of EU–USA FTA Impact on India
 
     **ML Forecasts of Trade-Diversion Effects from an EU–USA Free Trade Agreement on Indian Manufacturing Exports**
 
@@ -70,7 +70,7 @@ cells.append(code(r'''
 
     import torch, platform, subprocess
     print("=" * 65)
-    print("  🛡️  NiryatRakshak-AI  |  Environment Check")
+    print("  🛡️  VyaparDrishti  |  Environment Check")
     print("=" * 65)
     print(f"  Python  : {platform.python_version()}")
     print(f"  PyTorch : {torch.__version__}")
@@ -1607,7 +1607,7 @@ cells.append(code(r'''
         print(f"   💾  {path}  ({len(frame):,} rows)")
 
     print("\n" + "=" * 65)
-    print("  🛡️  NiryatRakshak-AI — Analysis Complete")
+    print("  🛡️  VyaparDrishti — Analysis Complete")
     print("  📊  All outputs saved to outputs/")
     print("  🚀  Run `streamlit run dashboard/app.py` for interactive dashboard")
     print("=" * 65)
@@ -1638,10 +1638,11 @@ notebook = {
     "nbformat_minor": 5,
 }
 
-out_path = Path(__file__).parent / "NiryatRakshak_AI_Kaggle.ipynb"
+out_path = Path(__file__).parent / "VyaparDrishti_Kaggle.ipynb"
 with open(out_path, "w", encoding="utf-8") as f:
     json.dump(notebook, f, indent=1, ensure_ascii=False)
 
 print(f"✅  Notebook written → {out_path}")
 print(f"    Cells: {len(cells)}  ({sum(1 for c in cells if c['cell_type']=='code')} code + "
       f"{sum(1 for c in cells if c['cell_type']=='markdown')} markdown)")
+

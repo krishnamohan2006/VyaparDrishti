@@ -1,5 +1,5 @@
 """
-NiryatRakshak-AI  |  Real-Data Streamlit Dashboard
+VyaparDrishti  |  Real-Data Streamlit Dashboard
 Run:  streamlit run dashboard/app.py
 Reads CSV outputs from the Kaggle notebook OR falls back to live API + simulation.
 """
@@ -14,7 +14,7 @@ import plotly.graph_objects as go
 from plotly.subplots import make_subplots
 
 st.set_page_config(
-    page_title="NiryatRakshak-AI",
+    page_title="VyaparDrishti",
     page_icon="🛡️",
     layout="wide",
     initial_sidebar_state="expanded",
@@ -268,7 +268,7 @@ def run_scenario(bilateral_df, fta_year, lib_depth, india_response, seed=42):
 #  SIDEBAR
 # ═════════════════════════════════════════════════════════════════════════════
 with st.sidebar:
-    st.markdown("## 🛡️ NiryatRakshak-AI")
+    st.markdown("## 🛡️ VyaparDrishti")
     st.markdown("**EU–USA FTA Impact on India**")
     st.markdown("---")
 
@@ -304,7 +304,7 @@ with st.sidebar:
 # ═════════════════════════════════════════════════════════════════════════════
 #  MAIN CONTENT
 # ═════════════════════════════════════════════════════════════════════════════
-st.markdown("# 🛡️ NiryatRakshak-AI")
+st.markdown("# 🛡️ VyaparDrishti")
 st.markdown("### ML Forecasts of Trade Diversion Effects from an EU–USA FTA on Indian Manufacturing Exports")
 
 # Load data

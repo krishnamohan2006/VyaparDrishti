@@ -1,4 +1,4 @@
-# NiryatRakshak-AI
+# VyaparDrishti
 
 Machine learning system for forecasting how a potential EU-USA free trade agreement could affect Indian manufacturing exports, with scenario simulation and policy-response exploration.
 
@@ -20,9 +20,9 @@ This project turns trade-policy questions into measurable scenario outputs.
 ## Repository Layout
 
 ```text
-NiryatRakshak_AI/
+VyaparDrishti/
 	build_notebook.py
-	NiryatRakshak_AI_Kaggle.ipynb
+	VyaparDrishti_Kaggle.ipynb
 	tradeshield-ran.ipynb
 	src/
 		data_engine.py
@@ -84,7 +84,7 @@ The following paths were executed and validated on Windows in this workspace:
 Use this when you want to explore scenarios immediately.
 
 ```powershell
-cd NiryatRakshak_AI
+cd VyaparDrishti
 python -m pip install -r requirements.txt
 streamlit run dashboard/app.py
 ```
@@ -97,11 +97,11 @@ What happens:
 ### Option B: Rebuild the Kaggle Notebook Artifact
 
 ```powershell
-cd NiryatRakshak_AI
+cd VyaparDrishti
 python build_notebook.py
 ```
 
-This rewrites NiryatRakshak_AI_Kaggle.ipynb from the builder script.
+This rewrites VyaparDrishti_Kaggle.ipynb from the builder script.
 
 ### Option C: Programmatic Data Pipeline Use
 
@@ -148,7 +148,7 @@ Interpretation:
 
 ## Policy-Relevant Value
 
-NiryatRakshak-AI can create impact through:
+VyaparDrishti can create impact through:
 
 - Early-warning analytics for sector-specific vulnerability
 - Comparable scenario design for policy teams before negotiations conclude
@@ -182,3 +182,4 @@ NiryatRakshak-AI can create impact through:
 ## License and Academic Use
 
 This repository is structured as an academic/research implementation. Verify source citation, methodological assumptions, and policy interpretation before external publication or official advisory use.
+

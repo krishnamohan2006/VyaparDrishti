@@ -1,5 +1,5 @@
 """
-NiryatRakshak-AI: Data Engine
+VyaparDrishti: Data Engine
 ============================
 Fetches real trade data from free public APIs (World Bank, IMF DOTS) and
 builds a gravity-model-calibrated synthetic panel for BACI/Comtrade-style
@@ -530,3 +530,4 @@ class TradeDiversionDataset:
         if not X_list:
             return np.zeros((0, seq_len, len(feature_cols))), np.zeros(0)
         return np.array(X_list, dtype=np.float32), np.array(y_list, dtype=np.float32)
+
